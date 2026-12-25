@@ -6,7 +6,7 @@
 <title>Trei variante de invitație</title>
 <meta name="claude:search" content="Trei variante ale aceleiași invitații de nuntă, în vișiniu cu auriu, de comparat cu butoanele A, B și C, cu filmări de fundal la alegere în antet: plic cu sigiliu și bujori, flori în linii aurii care se desenează singure și un singur cartonaș cu formular alături. Toate se încheie cu o lună plină aurie care răsare. Wedding invitation design comparison.">
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="baza.css"><link rel="stylesheet" href="animatii.css"><link rel="stylesheet" href="propuneri.css"><link rel="stylesheet" href="film.css"><link rel="stylesheet" href="luna.css">
+<link rel="stylesheet" href="baza.css"><link rel="stylesheet" href="animatii.css"><link rel="stylesheet" href="propuneri.css"><link rel="stylesheet" href="film.css"><link rel="stylesheet" href="luna.css"><link rel="stylesheet" href="muzica.css">
 </head>
 <body>
 <header class="va">
@@ -45,7 +45,7 @@
 <section id="invitatie" class="va vb">
   <div class="mono" aria-hidden="true"><span data-t="initiale"></span></div>
   <p class="mare" data-t="mesaj"></p>
-  <h2><svg class="orn" viewBox="0 0 90 24" aria-hidden="true"><path d="M2 12C16 -2 28 2 36 12S56 24 64 14 58 1 51 8 58 20 70 12L88 12M20 7C26 20 38 24 46 17"/></svg><span>Oamenii noștri</span><svg class="orn" viewBox="0 0 90 24" aria-hidden="true"><path d="M2 12C16 -2 28 2 36 12S56 24 64 14 58 1 51 8 58 20 70 12L88 12M20 7C26 20 38 24 46 17"/></svg></h2>
+  <h2><svg class="orn" viewBox="0 0 90 24" aria-hidden="true"><path d="M2 12C16 -2 28 2 36 12S56 24 64 14 58 1 51 8 58 20 70 12L88 12M20 7C26 20 38 24 46 17"/></svg><span>Prieteni de suflet</span><svg class="orn" viewBox="0 0 90 24" aria-hidden="true"><path d="M2 12C16 -2 28 2 36 12S56 24 64 14 58 1 51 8 58 20 70 12L88 12M20 7C26 20 38 24 46 17"/></svg></h2>
   <dl id="familie"></dl><svg class="val va" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="color:#4a1029"><path d="M0 61V30C200 0 350 0 600 28S1000 62 1200 22V61Z"/></svg>
 </section>
 <section id="poveste" class="va">
@@ -61,7 +61,7 @@
 <section id="confirmare">
   <img class="va" src="imagini/ghirlanda.svg" alt="">
   <form id="formular" novalidate>
-    <h2>Vă punem scaun la masă?</h2>
+    <h2>Vă rezervăm locul la masă?</h2>
     <p id="termen"></p>
     <fieldset><legend>Răspunsul vostru</legend>
       <label class="alege"><input type="radio" name="participa" id="participaDa" value="Da" checked><span>Da, venim</span></label>
@@ -91,6 +91,7 @@
 <p class="incheiere" data-t="incheiere"></p><p>Cu drag,</p>
 <p class="semn aur" data-t="miri"></p><p data-t="final"></p>
 <p class="nota">Pagină de probă. „Familia Popescu”, povestea și textele „Ea și El” sunt exemple, iar formularul nu trimite nimic.</p></footer>
+<button id="muzica" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="tacut" d="M3 3l18 18"/></svg><span>Pornește muzica</span></button>
 <div id="tematici" role="group" aria-label="Alege fundalul" hidden></div>
 <div id="alege" role="group" aria-label="Alege varianta"><button data-alege="a"><b>A</b><span>Plicul</span></button><button data-alege="b"><b>B</b><span>Folie de aur</span></button><button data-alege="c"><b>C</b><span>Cartonaș</span></button><button id="fundal" type="button" aria-expanded="false" aria-controls="tematici">Fundal</button><button id="reia" aria-label="Reia animația"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.2-5.1M19 3v5h-5"/></svg></button></div>
 <script src="date.js"></script>
@@ -99,6 +100,7 @@
 <script src="fundaluri.js"></script>
 <script src="film.js"></script>
 <script src="propuneri.js"></script>
+<script src="muzica.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,t={};addEventListener('input',e=>{if(!e.target.id)return;t[e.target.id]=1;h?.snapshot(()=>Object.keys(t).filter($).map(i=>[i,v($(i))]))},true);h?.ready?.(d=>{Array.isArray(d)&&d.forEach(([i,b])=>{const e=$(i);if(!e)return;if(b===!!b)e.checked=b;else e.value=b;e.dispatchEvent(new Event('change',{bubbles:true}))})})</script>
 </body>
 </html>

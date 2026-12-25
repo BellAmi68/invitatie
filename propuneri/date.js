@@ -24,9 +24,15 @@ window.INVITATIE = {
   ],
 
   // Încheierea. Pe 18 iulie 2027 luna e plină la 18:44; la Iași soarele apune pe la 20:59, iar luna răsare pe la 21:05.
-  luna: "În seara aceea e lună plină. Am verificat.",
+  luna: "În seara aceea va fi lună plină. Am verificat! ☺️",
   lunaDetaliu: "Soarele apune pe la nouă, iar luna răsare imediat după el.",
   incheiere: "Restul poveștii îl scriem cu voi de față.",
+
+  // Răspunsurile de după trimiterea formularului
+  dupaDa: "Mulțumim! Am primit confirmarea, v-am rezervat locurile. Așteptăm să ne revedem cu drag pe 18 iulie!",
+  dupaNu: "Mulțumim că ne-ați răspuns! Ne veți lipsi, dar vom ciocni un pahar și pentru voi. 🙏",
+
+  muzica: { fisier: "muzica/nocturna.mp3", titlu: "Chopin, Nocturna op. 9 nr. 2" }, // înregistrare Musopen, CC0
 
   // Harta caută „loc, adresa”. „semn” poate fi: inele, biserica, pahare.
   momente: [

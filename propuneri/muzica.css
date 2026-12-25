@@ -1,0 +1,8 @@
+#muzica{position:fixed;right:14px;bottom:78px;z-index:58;display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 18px 6px 14px;border-radius:24px;background:#fff6f1;color:#651a3a;border:1px solid #b98f45;box-shadow:0 6px 18px #1c040f59;font-size:15px}
+#muzica[hidden]{display:none}#muzica:hover{background:#f7ddd6}
+#muzica svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#muzica .tacut{display:none}#muzica.mic[aria-pressed=false] .tacut{display:block}
+#muzica.mic{width:48px;padding:0;justify-content:center}#muzica.mic span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* La C stă peste fotografie, ca să nu acopere butonul de confirmare și câmpurile */
+@media(min-width:800px){[data-v=c] #muzica{right:auto;left:14px}}
+@media(max-width:799px){[data-v=c] #muzica{bottom:auto;top:12px;right:12px}}

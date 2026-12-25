@@ -4,8 +4,7 @@ const D = window.INVITATIE, $ = id => document.getElementById(id);
 const pune = (id, t) => { $(id).textContent = t; };
 const el = (tag, text) => { const e = document.createElement(tag); e.textContent = text; return e; };
 const F = $('formular');
-const ziua = new Intl.DateTimeFormat('ro-RO', { timeZone: 'Europe/Bucharest', day: 'numeric', month: 'long' }).format(new Date(D.data));
-const raspuns = vin => vin ? `V-am pus scaun la masă. Ne vedem pe ${ziua}!` : 'Mulțumim că ne-ați spus. Ciocnim un pahar și pentru voi.';
+const raspuns = vin => vin ? D.dupaDa : D.dupaNu;
 for (const id of ['meniu', 'meniu2']) D.meniuri.forEach(x => $(id).append(el('option', x)));
 const potrivire = () => {
   $('detalii').hidden = $('participaNu').checked;
