@@ -71,6 +71,7 @@ const arataVarianta = v => {
   H.dataset.v = v; H.classList.remove('pornit'); scrollTo({ top: 0, behavior: 'instant' });
   $$('[data-alege]').forEach(b => b.setAttribute('aria-pressed', b.dataset.alege === v));
   $$('.linii').forEach(e => { e.innerHTML = v === 'b' ? window.LINII : ''; });
+  FILM.inchide(); FILM.pune();
   if (linistit) return;
   H.classList.add('anim'); $$('.apare,#confirmare>img').forEach(e => { e.classList.remove('vazut'); vede.observe(e); });
   void H.offsetWidth; v === 'a' ? plic() : porneste();
