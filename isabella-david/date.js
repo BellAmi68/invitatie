@@ -32,5 +32,5 @@ window.INVITATIE = {
 
   // Adresa scriptului Google care salvează confirmările (vezi README.md, în folderul principal).
   // Cât timp e goală, formularul merge doar de probă și nu trimite nimic.
-  adresaConfirmari: ""
+  adresaConfirmari: "https://script.google.com/macros/s/AKfycbzcXTpiQpwEiI2FWdy2NCFIZuyy7OnnLwP1K0pHCunBlzfUJkYFDEhvyQRdnYRPFr6PBg/exec"
 };
