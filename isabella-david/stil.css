@@ -43,7 +43,7 @@ dt{color:#8c3a45}dd{font:600 24px/1.25 var(--titlu)}
 #numar .gata{grid-column:1/-1;font:500 40px var(--titlu)}
 
 #program{background:var(--hartie)}#program h2{text-align:center}
-#momente{list-style:none;max-width:1120px;margin:clamp(32px,5vw,60px) auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+#momente{list-style:none;max-width:1120px;margin:clamp(32px,5vw,60px) auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
 #momente li{padding:8px clamp(16px,3vw,40px);text-align:center;border-left:1px solid #dfb3a5}#momente li:first-child{border:0}
 #momente svg{width:84px;height:84px;color:#a8455b}
 .ora{font:500 58px/1.1 var(--titlu);color:var(--vin2);font-variant-numeric:lining-nums}
@@ -54,7 +54,7 @@ h3{font:600 28px/1.15 var(--titlu);margin-bottom:10px}
 #confirmare{background:#e9aea6;padding-top:clamp(70px,9vw,110px)}
 #confirmare>img{display:block;width:min(560px,96%);margin:0 auto -64px;position:relative;z-index:1;pointer-events:none}
 form{max-width:680px;margin:0 auto;background:var(--hartie);border-radius:14px;padding:84px clamp(18px,5vw,56px) 36px;display:grid;gap:20px}
-form h2,#termen,#stare,form .nota{text-align:center}#termen{margin-top:-10px}
+form h2,#termen,#stare,form .nota{text-align:center}#termen:empty{display:none}#termen{margin-top:-10px}
 form label{display:grid;gap:6px;font-weight:600;align-content:end}
 #detalii{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 input,select,textarea{width:100%;min-height:48px;padding:10px 12px;font:400 16px Mulish,sans-serif;color:var(--cerneala);background:#fff;border:1.5px solid #b98083;border-radius:8px}

@@ -3,16 +3,16 @@
 // Orele se scriu AAAA-LL-ZZTHH:MM:00+03:00 (ora României: +03:00 vara, +02:00 iarna).
 // ─────────────────────────────────────────────────────────────
 window.INVITATIE = {
-  proba: true,               // true = arată nota „date provizorii”. Pune false la final.
+  proba: true,               // true = arată nota „versiune în lucru”. Pune false la final.
   mireasa: "Isabella",
-  mire: "Mirele",
-  oras: "Orașul, România",
-  data: "2027-09-11T14:00:00+03:00",
+  mire: "David",
+  oras: "Iași, România",
+  data: "2027-07-18T18:00:00+03:00",
 
   mesaj: "Cu inimile pline de bucurie, vă invităm să fiți alături de noi în ziua în care ne spunem „Da”.",
-  nasi: "Numele nașilor",
-  parintiMireasa: "Numele părinților miresei",
-  parintiMire: "Numele părinților mirelui",
+  nasi: "",                  // gol = nu apare
+  parintiMireasa: "Marta și Adrian",
+  parintiMire: "Cristina și Gabriel",
 
   povesteTitlu: "Povestea noastră începe un nou capitol",
   poveste: [
@@ -20,19 +20,17 @@ window.INVITATIE = {
     "Ne dorim să o trăim înconjurați de oamenii care ne-au crescut, ne-au sfătuit și ne-au făcut să râdem. Adică de voi."
   ],
 
-  // Harta se deschide după câmpul „adresa”.
+  // Harta caută „loc, adresa”. „semn” poate fi: inele, biserica, pahare.
   momente: [
-    { titlu: "Cununia civilă",    ora: "2027-09-11T14:00:00+03:00", minute: 45,  loc: "Locul cununiei civile", adresa: "Strada și numărul, orașul" },
-    { titlu: "Cununia religioasă", ora: "2027-09-11T16:00:00+03:00", minute: 60,  loc: "Numele bisericii",      adresa: "Strada și numărul, orașul" },
-    { titlu: "Petrecerea",        ora: "2027-09-11T19:00:00+03:00", minute: 540, loc: "Numele restaurantului", adresa: "Strada și numărul, orașul" }
+    { titlu: "Sărbătoarea nunții", semn: "pahare", ora: "2027-07-18T18:00:00+03:00", minute: 540, loc: "Diamond Ballroom", adresa: "Iași" }
   ],
 
-  confirmarePanaLa: "2027-08-11T23:59:00+03:00",
+  confirmarePanaLa: "",      // ex. "2027-06-18T23:59:00+03:00"; gol = nu apare
   cazare: true,              // false = ascunde întrebarea despre cazare
-  meniuri: ["Meniu standard", "Meniu vegetarian"],
+  meniuri: [],               // ex. ["Meniu standard", "Meniu vegetarian"]; gol = întrebarea nu apare
   contact: "",               // opțional, ex. "Isabella, 07xx xxx xxx" (va fi public!)
 
-  // Adresa scriptului Google care salvează confirmările (vezi README.md).
+  // Adresa scriptului Google care salvează confirmările (vezi README.md, în folderul principal).
   // Cât timp e goală, formularul merge doar de probă și nu trimite nimic.
   adresaConfirmari: ""
 };
