@@ -1,0 +1,24 @@
+// Se lipește în Google Sheet: Extensii > Apps Script (înlocuiește tot ce e acolo).
+const COLOANE = ['participa','nume','adulti','partener','copii','meniu','meniu2','cazare','mesaj','contact'];
+const TITLURI = ['Primit la','Participă','Nume','Adulți','Partener','Copii','Meniu 1','Meniu 2','Cazare','Mesaj','Contact'];
+
+function doPost(e) {
+  const raspuns = ok => ContentService.createTextOutput(JSON.stringify({ ok })).setMimeType(ContentService.MimeType.JSON);
+  const p = (e && e.parameter) || {};
+  if (p.site) return raspuns(true);                       // robot de spam: ignorat
+  if (!String(p.nume || '').trim()) return raspuns(false);
+  const lacat = LockService.getScriptLock();
+  try {
+    lacat.waitLock(20000);
+    const foaie = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+    if (foaie.getLastRow() === 0) foaie.appendRow(TITLURI);
+    // Apostroful oprește textele care ar putea fi interpretate ca formule.
+    const curat = v => { const s = String(v || '').slice(0, 1000); return /^\s*[=+\-@]/.test(s) ? "'" + s : s; };
+    foaie.appendRow([new Date()].concat(COLOANE.map(c => curat(p[c]))));
+    return raspuns(true);
+  } catch (err) {
+    return raspuns(false);
+  } finally {
+    lacat.releaseLock();
+  }
+}
