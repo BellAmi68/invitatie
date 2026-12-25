@@ -1,0 +1,72 @@
+/* Paleta comună: vișiniu cu auriu. A folosește baza.css; B și C o modifică. */
+:root{--cais:#dcb66c;--aur:#d9b46a;--aurInchis:#8a6424}
+[data-v=a] .vb:not(.va),[data-v=a] .vc,[data-v=b] .va:not(.vb),[data-v=b] .vc,[data-v=c] .va,[data-v=c] .vb,[data-v=c] footer{display:none!important}
+html{scroll-padding-bottom:84px}
+body{padding-bottom:64px}
+.aur{background:linear-gradient(100deg,#f7e7bd,#d3a953 45%,#f3deaa 70%,#c4983f);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.12em .3em}
+.numar{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.numar b{display:block;font:500 clamp(40px,9vw,92px)/1 var(--titlu);color:var(--aur);font-variant-numeric:lining-nums tabular-nums}
+.orn{width:74px;fill:none;stroke:currentColor;stroke-width:1.3;color:var(--aurInchis);flex:none}.orn:last-child{transform:scaleX(-1)}
+section h2:has(.orn){display:flex;align-items:center;justify-content:center;gap:16px;text-align:center}
+.mono{width:132px;height:132px;margin:0 auto 26px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--aurInchis);outline:1px solid #b98f45;outline-offset:6px;font:400 38px/1 var(--scris);color:var(--vin2)}
+#invitatie h2{margin-top:clamp(44px,6vw,72px);font-size:clamp(28px,4vw,42px)}#invitatie dl{margin-top:26px}
+section{position:relative}.val{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(26px,5vw,60px);fill:currentColor}
+[data-v=a] main>section:not(#confirmare){padding-bottom:clamp(90px,12vw,160px)}
+/* A */
+[data-v=a] .card{outline-color:#b98f45}[data-v=a] h1 i{color:var(--aurInchis)}
+.sigiliu,.sigiliu:hover{background:radial-gradient(circle at 35% 30%,#f6e2ae,#d3a953 55%,#a87a2e);box-shadow:0 5px 12px #2c071466,inset 0 0 0 7px #bd9040,inset 0 2px 10px 7px #8a642466}
+figure{margin:0;padding:0 22px 22px 0}
+.poza{position:relative;aspect-ratio:4/5;max-height:520px;width:100%;display:grid;place-items:center;background:linear-gradient(150deg,#8b3052,#5d1837);font:400 110px/1 var(--scris);color:#e9cf97}
+.poza::after{content:"";position:absolute;inset:22px -22px -22px 22px;border:7px solid var(--aur);z-index:-1}#poveste figure{position:relative;z-index:0}
+figcaption{margin-top:34px;font-size:14px;color:#e5b3ae}
+#poveste{align-items:center}#poveste h2{margin-bottom:20px}#poveste .numar{grid-column:1/-1;margin-top:20px}
+/* B */
+[data-v=b]{--fond:#3b0a1f}
+[data-v=b] body{background:var(--fond);color:#f3dfd3}
+.gala{background:var(--fond);min-height:min(100svh,960px);padding:clamp(150px,34vw,190px) 20px}
+.gala::after{content:"";position:absolute;inset:14px;border:1px solid #a9803d;pointer-events:none}
+.centru{position:relative;z-index:2;text-align:center;display:grid;justify-items:center;gap:10px;width:min(760px,100%)}
+.pentru{font:italic 500 21px/1.3 var(--titlu)}.gala .pentru{color:#eacb8a}
+.gala h1{font-size:clamp(74px,21vw,150px);line-height:.92;margin:-4px 0 4px}.gala h1 i{color:var(--aur);font-size:.36em}
+.gala .numar{width:min(470px,100%);margin:12px 0 8px}.gala .numar b{font-size:clamp(34px,9vw,52px)}
+.gala .buton{background:var(--aur);color:#3b0a1f}.gala .buton:hover{background:#ecd29a}
+.linii{position:absolute;width:clamp(300px,56vw,680px);pointer-events:none}.linii svg{display:block;width:100%;overflow:visible}
+.linii.jos{left:-70px;bottom:-60px}.linii.sus{right:-70px;top:-60px;transform:rotate(180deg)}
+.linii :is(path,circle){fill:var(--fond);stroke:#c99f52;stroke-width:1.5;stroke-linecap:round}.linii .g{fill:none;stroke:#a9803d}.linii .p{fill:var(--aur);stroke:none}
+[data-v=b] :is(#invitatie,#eael,#program){color:#f3dfd3;background:#4a1029}[data-v=b] #eael{background:#5c1735}[data-v=b] #program{background:var(--fond)}
+[data-v=b] :is(h2,.ora,#momente svg,dt,.orn){color:#e6c786}[data-v=b] .mono{border-color:#a9803d;color:#ecd29a}
+[data-v=b] #momente .link a{color:#ecd29a}
+.doi2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:44px;max-width:900px;margin:clamp(36px,5vw,56px) auto 0;text-align:center}
+.medalion{width:190px;height:190px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#80294b,#3b0a1f);border:2px solid var(--aur);outline:1px solid #a9803d;outline-offset:7px;font:400 104px/1 var(--scris);color:#ecd29a}
+#eael article p{font:italic 500 22px/1.4 var(--titlu);max-width:21em;margin:0 auto}
+[data-v=b] #confirmare{background:#4a1029}[data-v=b] form{color:var(--cerneala);border:1px solid var(--aur);outline:1px solid #a9803d;outline-offset:7px;padding-top:44px;border-radius:4px}[data-v=b] #confirmare form h2{color:var(--vin2)}
+[data-v=b] footer{background:var(--fond)}
+@media(min-width:861px){.gala{min-height:calc(100svh - 64px);padding:56px 20px}.gala h1{font-size:clamp(80px,min(9vw,17vh),140px);display:flex;align-items:center;justify-content:center;white-space:nowrap}.centru{width:auto}.linii{width:min(44vw,72vh)}}
+/* C */
+[data-v=c] body{background:var(--vin);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.simplu{min-height:calc(100svh - 64px);max-height:none;padding:32px 20px;background:var(--vin)}
+.fila{position:relative;width:min(470px,100%);background:var(--hartie);color:var(--cerneala);text-align:center;padding:38px 26px 34px;border-radius:6px;box-shadow:0 24px 60px #1c040f80;display:grid;gap:12px;justify-items:center;border-top:6px solid var(--aur)}
+.fila h1{font-size:clamp(50px,14vw,68px)}.fila h1 i{display:inline-block;color:var(--aurInchis);font-size:30px}.fila h1 span{display:block}
+.fila .pentru{color:var(--aurInchis)}
+.rand{border-block:1px solid #d3b47a;padding:14px 0 6px;width:100%}.fila .numar{width:100%}.fila .numar b{font-size:38px;color:var(--vin2)}.fila .numar{font-size:14px}
+.rand .link{margin-top:0}.rand .link a{display:inline-flex;align-items:center;min-height:44px;color:#8c2443;font-weight:700;text-underline-offset:4px}
+.mici{font-size:15px}.floare{position:absolute;width:min(560px,96%);left:-150px;bottom:-170px}
+[data-v=c] #confirmare{background:var(--hartie);min-height:calc(100svh - 64px);display:grid;align-content:center;padding:40px max(3vw,20px)}
+[data-v=c] form{padding:0;width:min(560px,100%)}
+@media(min-width:861px){[data-v=c] .fila .buton{display:none}[data-v=c] .simplu{position:sticky;top:0;height:calc(100svh - 64px);min-height:760px}}
+@media(max-width:860px){[data-v=c] body{display:block}[data-v=c] .simplu{min-height:0;padding-bottom:130px}.floare{width:340px;left:-90px;bottom:-130px}}
+/* Butoanele de comparat */
+#alege{position:fixed;inset:auto 0 0;z-index:60;display:flex;justify-content:center;gap:6px;padding:8px 10px;height:64px;background:#fff6f1;border-top:1px solid #d3b47a}
+#alege button{min-height:46px;padding:6px 14px;background:none;color:var(--vin2);border-radius:8px;font-size:14.5px;gap:6px;flex:0 1 180px;line-height:1.15}#alege b{font:600 22px/1 var(--titlu)}
+#alege button:not([aria-pressed=true]):hover{background:#f7ddd6}#alege [aria-pressed=true]{background:var(--vin2);color:#fff6f1}#alege #reia{flex:0 0 46px;padding:0}#reia svg{width:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#plic{bottom:64px}
+/* Mișcare */
+@keyframes scrie{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% -10% -20% 0)}}
+@keyframes trage{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes apar{from{opacity:0}}
+.anim:not(.pornit) :is(.gala .centru>*,.linii,.fila,.floare){opacity:0}
+.pornit .linii :is(path,circle):not(.p){stroke-dasharray:1;animation:trage 1.5s calc(var(--n)*.11s) ease-out backwards}.pornit .linii .p{animation:apar .5s 2.6s backwards}
+.pornit .gala .centru>:not(h1){animation:ridica .9s backwards 2.7s}.pornit .gala .centru>.pentru{animation-delay:.2s}.pornit .gala .centru>.mic{animation-delay:.4s}
+.pornit .gala h1 span{animation:scrie 1.3s .7s ease-in-out backwards}.pornit .gala h1 i{animation:apar .5s 1.7s backwards}.pornit .gala h1 span:last-child{animation-delay:1.9s;animation-duration:1s}
+.pornit .fila{animation:ridica .8s backwards}.pornit .floare{animation:rasare 1.3s .3s cubic-bezier(.2,.8,.3,1) backwards}@keyframes rasare{from{scale:.3;rotate:-50deg;opacity:0}}
+@media(max-width:760px){#poveste figure{max-width:330px}.orn{width:44px}section h2:has(.orn){gap:9px}#alege{padding:8px 6px;gap:3px}#alege button{padding:4px 7px;font-size:13px}.linii{width:min(88vw,420px)}.linii.jos{left:-90px;bottom:-60px}.linii.sus{right:-90px;top:-60px}}

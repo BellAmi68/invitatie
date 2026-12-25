@@ -21,3 +21,7 @@ Dacă cineva răspunde de două ori, apar două rânduri; contează ultimul.
 Repo-ul și pagina sunt publice: nu pune aici lista de invitați sau telefoane.
 
 Ilustrațiile sunt originale. Fonturile (Pinyon Script, Cormorant, Mulish) au licență SIL OFL.
+
+## Propuneri de design
+
+`propuneri/` conține trei variante ale invitației, pe aceeași pagină (`#a`, `#b`, `#c`), pentru alegere. Nu este legată de pagina publicată, iar formularul din ea nu trimite nimic.
