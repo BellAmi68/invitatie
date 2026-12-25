@@ -22,7 +22,7 @@ window.INVITATIE = {
 
   // Harta caută „loc, adresa”. „semn” poate fi: inele, biserica, pahare.
   momente: [
-    { titlu: "Sărbătoarea nunții", semn: "pahare", ora: "2027-07-18T18:00:00+03:00", minute: 540, loc: "Diamond Ballroom", adresa: "Iași" }
+    { titlu: "Sărbătoarea nunții", semn: "pahare", ora: "2027-07-18T18:00:00+03:00", minute: 540, loc: "Diamond Ballroom", adresa: "Comuna Mogoșești, 707335, județul Iași" }
   ],
 
   confirmarePanaLa: "",      // ex. "2027-06-18T23:59:00+03:00"; gol = nu apare
