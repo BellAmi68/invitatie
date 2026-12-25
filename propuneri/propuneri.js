@@ -33,12 +33,15 @@ const numara = () => { const s = Math.max(0, Math.floor((new Date(D.data) - Date
   [[Math.floor(s / 86400), 'zi', 'zile'], [Math.floor(s / 3600) % 24, 'oră', 'ore'], [Math.floor(s / 60) % 60, 'minut', 'minute'], [s % 60, 'secundă', 'secunde']].forEach(([n, a, b], i) => cadrane.forEach(c => { c[i][0].textContent = n; c[i][1].textContent = n === 1 ? a : b; })); };
 setInterval(numara, 1000); numara();
 
+// Stelele din încheiere
+$('.stele').innerHTML = Array.from({ length: 46 }, () => `<circle cx="${intre(0, 600)}" cy="${intre(0, 170)}" r="${intre(.5, 1.6)}" opacity="${intre(.35, 1)}"/>`).join('');
+
 // Petale: roz și vișinii la A, foiță de aur la B și C
 const CULORI = { a: [['#f7cfcb', '#d98290'], ['#fff1e8', '#e9b9a8'], ['#a83c58', '#5d1430'], ['#f6e3b4', '#b98a3c']], b: [['#f7e7bd', '#c4983f'], ['#ecd29a', '#a87a2e']] };
 const petale = (unde, cate, fix, intarziere) => {
   const p = el('div', '', 'ploaie' + (fix ? ' fix' : '')), h = (fix ? innerHeight : unde.offsetHeight) + 60, gata = [], C = CULORI[H.dataset.v] || CULORI.b; p.setAttribute('aria-hidden', 'true'); unde.append(p);
-  for (let i = 0; i < cate; i++) { const e = el('i'), mare = H.dataset.v === 'a' && !fix && i % 6 === 0, m = mare ? intre(48, 78) : intre(10, 20), [a, b] = C[i % C.length], dx = intre(-90, 90), r = intre(0, 360);
-    e.style.cssText = `left:${intre(0, 98)}%;width:${m}px;height:${m * 1.2}px;background:linear-gradient(140deg,${a},${b})${mare ? ';filter:blur(5px);opacity:.8' : ''}`; p.append(e);
+  for (let i = 0; i < cate; i++) { const e = el('i'), mare = H.dataset.v === 'a' && !fix && i % 6 === 0, m = mare ? intre(48, 78) : intre(10, 20), [a, b] = C[i % C.length], dx = mare ? intre(-12, 12) : intre(-90, 90), r = intre(0, 360);
+    e.style.cssText = `left:${mare ? (i % 12 ? intre(88, 98) : intre(-8, 2)) : intre(0, 98)}%;width:${m}px;height:${m * 1.2}px;background:linear-gradient(140deg,${a},${b})${mare ? ';filter:blur(5px);opacity:.8' : ''}`; p.append(e);
     gata.push(e.animate([0, .25, .5, .75, 1].map((t, k) => ({ transform: `translate(${dx * t + (k % 2 ? 26 : -14)}px,${h * t}px) rotate(${r + t * 300}deg) rotateY(${t * 540}deg)`, opacity: t === 1 ? 0 : 1 })), { duration: intre(4500, 8500), delay: intre(0, intarziere), fill: 'both' }).finished); }
   Promise.allSettled(gata).then(() => p.remove());
 };
@@ -63,7 +66,7 @@ const plic = () => {
 // Apariția la derulare
 const arata = (s, dx, dy) => $$(s).forEach((e, i) => { e.classList.add('apare'); e.style.setProperty('--d', Math.min(i, 5) * .14 + 's'); if (dx) { e.style.setProperty('--dx', dx); e.style.setProperty('--dy', dy); } });
 const vede = new IntersectionObserver(x => x.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vazut'); vede.unobserve(e.target); } }));
-if (!linistit) { arata('.mono,.mare,#invitatie h2,#familie>div,#eael h2,#eael article,#program h2,#momente li,#poveste .numar,footer>p'); arata('#poveste figure', '-50px', '0px'); arata('#poveste h2,#povesteText p', '50px', '0px'); }
+if (!linistit) { arata('.mono,.mare,#invitatie h2,#familie>div,#eael h2,#eael article,#program h2,#momente li,#poveste .pana,#poveste .numar,footer>p'); arata('#poveste figure', '-50px', '0px'); arata('#poveste h2,#povesteText p', '50px', '0px'); }
 
 // Schimbarea variantei
 const arataVarianta = v => {
@@ -73,7 +76,7 @@ const arataVarianta = v => {
   $$('.linii').forEach(e => { e.innerHTML = v === 'b' ? window.LINII : ''; });
   FILM.inchide(); FILM.pune();
   if (linistit) return;
-  H.classList.add('anim'); $$('.apare,#confirmare>img').forEach(e => { e.classList.remove('vazut'); vede.observe(e); });
+  H.classList.add('anim'); $$('.apare,.cer,#confirmare>img').forEach(e => { e.classList.remove('vazut'); vede.observe(e); });
   void H.offsetWidth; v === 'a' ? plic() : porneste();
 };
 $$('.card>*').forEach((e, i) => e.style.setProperty('--i', i));

@@ -1,6 +1,6 @@
 /* Paleta comună: vișiniu cu auriu. A folosește baza.css; B și C o modifică. */
 :root{--cais:#dcb66c;--aur:#d9b46a;--aurInchis:#8a6424}
-[data-v=a] .vb:not(.va),[data-v=a] .vc,[data-v=b] .va:not(.vb),[data-v=b] .vc,[data-v=c] .va,[data-v=c] .vb,[data-v=c] footer{display:none!important}
+[data-v=a] .vb:not(.va),[data-v=a] .vc,[data-v=b] .va:not(.vb),[data-v=b] .vc,[data-v=c] .va,[data-v=c] .vb{display:none!important}
 html{scroll-padding-bottom:84px}
 body{padding-bottom:64px}
 .aur{background:linear-gradient(100deg,#f7e7bd,#d3a953 45%,#f3deaa 70%,#c4983f);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.12em .3em}

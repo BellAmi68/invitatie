@@ -12,16 +12,21 @@ window.INVITATIE = {
   oras: "Iași, România",
   data: "2027-07-18T18:00:00+03:00",
 
-  mesaj: "Cu inimile pline de bucurie, vă invităm să fiți alături de noi în ziua în care ne spunem „Da”.",
+  mesaj: "Ne-am ales unul pe altul. Apoi i-am ales pe cei cu care vrem să sărbătorim, iar la voi n-am stat pe gânduri.",
   nasi: "",                  // gol = nu apare
   parintiMireasa: "Marta și Adrian",
   parintiMire: "Cristina și Gabriel",
 
-  povesteTitlu: "Povestea noastră începe un nou capitol",
+  povesteTitlu: "Cum am ajuns la o sală de bal", // text de probă, până vine povestea adevărată
   poveste: [
-    "Unele zile le aștepți cu nerăbdare și le ții minte toată viața. Pentru noi, aceasta este una dintre ele.",
-    "Ne dorim să o trăim înconjurați de oamenii care ne-au crescut, ne-au sfătuit și ne-au făcut să râdem. Adică de voi."
+    "Am pornit de la o listă scurtă, cu oamenii fără de care nu se poate.",
+    "Lista s-a tot lungit. N-am tăiat pe nimeni, așa că am căutat o sală mai mare."
   ],
+
+  // Încheierea. Pe 18 iulie 2027 luna e plină la 18:44; la Iași soarele apune pe la 20:59, iar luna răsare pe la 21:05.
+  luna: "În seara aceea e lună plină. Am verificat.",
+  lunaDetaliu: "Soarele apune pe la nouă, iar luna răsare imediat după el.",
+  incheiere: "Restul poveștii îl scriem cu voi de față.",
 
   // Harta caută „loc, adresa”. „semn” poate fi: inele, biserica, pahare.
   momente: [
