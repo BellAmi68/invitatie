@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Isabella &amp; David, invitație de nuntă</title>
-<meta name="claude:search" content="Invitație de nuntă online, în limba română, cu numele mirilor pe un cartonaș arcuit înconjurat de bujori. Invitații văd programul zilei, deschid harta, adaugă evenimentul în calendar și completează formularul de confirmare. Wedding invitation website, RSVP page.">
+<meta name="claude:search" content="Invitație de nuntă online, în limba română, cu numele mirilor pe un cartonaș arcuit înconjurat de bujori, care iese dintr-un plic cu sigiliu; florile și petalele se mișcă discret. Invitații văd programul zilei, deschid harta, adaugă evenimentul în calendar și completează formularul de confirmare. Wedding invitation website, RSVP page.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#4a1029">
 <meta property="og:type" content="website">
@@ -12,6 +12,11 @@
 <meta property="og:description" content="Deschideți invitația pentru program, locații și confirmare.">
 <meta property="og:image" content="https://invitatii.aisucces.ro/isabella-david/imagini/previzualizare.jpg">
 <link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="animatii.css">
+<script>
+// Acoperă pagina până apare plicul (nu și pentru cine are animațiile oprite sau vine direct la o secțiune)
+try { if (!location.hash && !matchMedia('(prefers-reduced-motion:reduce)').matches && !sessionStorage.plicDeschis) document.documentElement.classList.add('acoperit'); } catch {}
+</script>
 </head>
 <body>
 <header id="acasa">
@@ -22,8 +27,8 @@
     <p id="oras"></p>
     <a class="buton" href="#confirmare">Confirmă prezența</a>
   </div>
-  <img class="buchet st" src="imagini/buchet.svg" alt="">
-  <img class="buchet dr" src="imagini/buchet.svg" alt="">
+  <div class="buchet st"><img class="frunze" src="imagini/buchet-frunze.svg" alt=""><img class="spate" src="imagini/buchet-spate.svg" alt=""><img class="fata" src="imagini/buchet-fata.svg" alt=""></div>
+  <div class="buchet dr"><img class="frunze" src="imagini/buchet-frunze.svg" alt=""><img class="spate" src="imagini/buchet-spate.svg" alt=""><img class="fata" src="imagini/buchet-fata.svg" alt=""></div>
 </header>
 <nav aria-label="Secțiuni"><a href="#invitatie">Invitația</a><a href="#program">Unde și când</a><a href="#confirmare">Confirmare</a></nav>
 <main>
@@ -75,6 +80,7 @@
 </footer>
 <script src="date.js"></script>
 <script src="invitatie.js"></script>
+<script src="animatii.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,t={};addEventListener('input',e=>{if(!e.target.id)return;t[e.target.id]=1;h?.snapshot(()=>Object.keys(t).filter($).map(i=>[i,v($(i))]))},true);h?.ready?.(d=>{Array.isArray(d)&&d.forEach(([i,b])=>{const e=$(i);if(!e)return;if(b===!!b)e.checked=b;else e.value=b;e.dispatchEvent(new Event('change',{bubbles:true}))})})</script>
 </body>
 </html>

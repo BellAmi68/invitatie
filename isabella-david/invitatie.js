@@ -67,13 +67,14 @@ F.addEventListener('submit', async e => {
   if (!vin) for (const k of ['adulti', 'copii', 'partener', 'meniu', 'meniu2', 'cazare']) d[k] = '';
   if (d.adulti !== '2') d.partener = d.meniu2 = '';
   if (!D.cazare) d.cazare = '';
-  if (!D.adresaConfirmari) { pune('stare', 'Formularul e în regim de probă: răspunsul nu a fost trimis.'); return; }
+  if (!D.adresaConfirmari) { pune('stare', 'Formularul e în regim de probă: răspunsul nu a fost trimis.'); if (vin) document.dispatchEvent(new Event('confirmat')); return; }
   $('trimite').disabled = true; pune('stare', 'Se trimite…');
   try {
     const r = await fetch(D.adresaConfirmari, { method: 'POST', body: new URLSearchParams(d) });
     if (!(await r.json()).ok) throw 0;
     F.reset(); potrivire();
     pune('stare', vin ? 'Mulțumim! Am primit confirmarea și abia așteptăm să vă vedem.' : 'Mulțumim că ne-ați anunțat. Ne veți lipsi!');
+    if (vin) document.dispatchEvent(new Event('confirmat'));
   } catch { pune('stare', 'Răspunsul nu a putut fi trimis. Verificați conexiunea și încercați din nou.'); }
   $('trimite').disabled = false;
 });
