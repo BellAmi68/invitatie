@@ -1,5 +1,11 @@
-@font-face{font-family:Gelasio;src:url(fonturi/gelasio-latin-ext-700-italic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
-@font-face{font-family:Gelasio;src:url(fonturi/gelasio-latin-700-italic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+@font-face{font-family:"Alex Brush";src:url(fonturi/alex-brush-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"Alex Brush";src:url(fonturi/alex-brush-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+@font-face{font-family:"Playfair Display";src:url(fonturi/playfair-display-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"Playfair Display";src:url(fonturi/playfair-display-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+@font-face{font-family:"EB Garamond";src:url(fonturi/eb-garamond-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"EB Garamond";src:url(fonturi/eb-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+@font-face{font-family:"EB Garamond";src:url(fonturi/eb-garamond-latin-ext-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"EB Garamond";src:url(fonturi/eb-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
 @font-face{font-family:"Pinyon Script";src:url(fonturi/pinyon-script-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
 @font-face{font-family:"Pinyon Script";src:url(fonturi/pinyon-script-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
 @font-face{font-family:"Cormorant";src:url(fonturi/cormorant-latin-ext-wght-normal.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
@@ -8,7 +14,7 @@
 @font-face{font-family:"Cormorant";src:url(fonturi/cormorant-latin-wght-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
 @font-face{font-family:"Mulish";src:url(fonturi/mulish-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 1000;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
 @font-face{font-family:"Mulish";src:url(fonturi/mulish-latin-wght-normal.woff2) format("woff2");font-weight:200 1000;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
-:root{color-scheme:light;--vin:#660000;--ivoriu:#EDEAD7;--foaie:#fbf9ef;--cerneala:#3b0000;--aur:#c9a25a;--aurInchis:#7d5a1c;--titlu:Cormorant,Georgia,serif;--scris:"Pinyon Script","Snell Roundhand",cursive}
+:root{color-scheme:light;--maro:#8a6a4a;--vin:#660000;--ivoriu:#F7F1E8;--foaie:#fbf9ef;--cerneala:#3b0000;--aur:#c9a25a;--aurInchis:#7d5a1c;--titlu:Cormorant,Georgia,serif;--scris:"Pinyon Script","Snell Roundhand",cursive}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;background:var(--ivoriu)}
 body{margin:0;background:var(--ivoriu);color:var(--cerneala);font:16.5px/1.6 Mulish,system-ui,sans-serif;overflow-x:clip}
@@ -119,21 +125,53 @@ h1{--h:min(17.5vw,13svh);display:grid;justify-items:center;gap:calc(var(--h)*.04
 h1 img{height:var(--h);width:auto}h1 .si{height:calc(var(--h)*.62)}
 @media(min-width:700px){.text{padding-top:24svh;gap:20px}h1{--h:min(7.6vw,17svh);display:flex;align-items:center;gap:calc(var(--h)*.08)}h1 .si{height:calc(var(--h)*.68)}}
 
-/* Titlurile de cupru */
-h2,.salut,.ps b{font-family:Gelasio,Georgia,serif;font-style:italic;font-weight:700;color:#8f3d0a;background:linear-gradient(#b9600f,#8f3d0a 34%,#d27a2a 50%,#8a3807 62%,#5e2003);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 -.6px 0 #ffdcb4) drop-shadow(0 1.2px 0 #3f1200b3) drop-shadow(0 3px 3px #3f120033)}
-h2{font-size:clamp(31px,4.8vw,48px);line-height:1.25;padding:.04em .1em .1em}
-.salut{font-size:clamp(24px,3vw,30px);line-height:1.4;text-align:center;padding:0 .1em;margin-bottom:10px}
-dd{text-wrap:balance}
+/* Titlurile, numele și textele */
+h2{font:400 37px/33px "Playfair Display",Georgia,serif;color:var(--maro)}
+h3,.ps b{font-family:"Playfair Display",Georgia,serif;font-weight:400;color:var(--maro)}
+dt{font:700 17px/20px "Playfair Display",Georgia,serif;letter-spacing:0;color:var(--maro)}
+dd,.semn{font:400 33px/40px "Alex Brush",cursive;color:var(--maro);text-wrap:balance}
+.cuvinte .salut,.cuvinte .mare,.cuvinte .deScris{font:400 16px/24px ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";color:#0f172b;text-align:center;text-wrap:pretty;max-width:30em;margin:0 auto 14px}
+.soapta,.incheiere,.cuDrag,.ps p{font:italic 400 clamp(19px,2vw,23px)/1.5 "EB Garamond",Georgia,serif;letter-spacing:.05em}
+.soapta{max-width:36em;margin-inline:auto}
+hr{background:linear-gradient(90deg,#0000,#c9a986,#0000)}
+
+/* Florile */
+#poveste{overflow:hidden}
+.colt,.ciorchine{position:absolute;pointer-events:none;opacity:.86}
+.colt{left:14px;top:10px;width:clamp(130px,15vw,215px)}
+.ciorchine{right:14px;bottom:14px;width:clamp(120px,14vw,200px)}
+.cartonas{max-width:890px;background:#fff;border:2px solid var(--maro);border-radius:36px;box-shadow:none}
+.cartonas>img{width:min(200px,54%);margin:26px auto 0;opacity:.92}
+dl{gap:22px 20px}
+.nasi::before{content:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="70" viewBox="0 0 80 70" fill="none" stroke="%23d9c9b8" stroke-width="2"><path d="M40 68 7 35A19.5 19.5 0 1 1 40 11 19.5 19.5 0 1 1 73 35Z" stroke-linejoin="round"/></svg>');display:block;height:70px;margin:-10px 0 34px}
+
+/* Numărătoarea */
+#timp{text-align:center;background:none;isolation:isolate}
+#timp::before{content:"";position:absolute;inset:0;z-index:-1;background:url(imagini/acuarela.webp) center 30%/min(1320px,100%) 92% no-repeat}
+.numar{gap:clamp(16px,4.600vw,66px);margin:80px auto 74px;max-width:1066px}
+.numar div{flex:0 1 217px;aspect-ratio:217/238;border-radius:110px;background:#fff;border:1px solid var(--maro);outline:0;padding-bottom:12px}
+.numar b{font:400 clamp(48px,6.800vw,80px)/1.150 "Alex Brush",cursive;color:var(--maro);font-variant-numeric:normal}
+.numar span{font:400 clamp(16px,1.800vw,22px)/1.2 "EB Garamond",serif;letter-spacing:.09em;text-transform:uppercase;color:#6f5a47}
+#timp>img{width:140px;margin:34px auto 0;opacity:.9}
 
 /* Încheierea scrisorii */
 #semnatura{text-align:center;padding-top:20px;padding-bottom:70px}
-.incheiere{margin:0 auto 26px}.cuDrag{font:italic 500 24px/1.3 var(--titlu)}
-.semn img{width:min(560px,92%);height:auto;margin:10px auto 0}
-.ps{display:flex;gap:14px;justify-content:center;align-items:baseline;max-width:640px;margin:54px auto 0;padding-top:30px;border-top:1px solid #c9a25a80;text-align:left}
-.ps b{font-size:30px;line-height:1.3;flex:none;padding:0 .1em}.ps p{font:italic 500 clamp(23px,3vw,28px)/1.35 var(--titlu)}
-.ps small{display:block;font-size:.8em;color:#6d4a3a;margin-top:6px}
-h1 img{filter:brightness(1.13) contrast(1.05) drop-shadow(0 3px 10px #140000cc)}
-@media(min-width:700px){h1{--h:min(7vw,17svh)}}
-@media(min-width:700px) and (max-aspect-ratio:4/5){h1{--h:8.8vw}.titlu{font-size:25px}.data{font-size:32px}.oras{font-size:26px}}
-.inima{background:none;fill:var(--foaie)}
+.incheiere{margin:0 auto 26px;color:inherit}.semn{margin-top:8px}
+.ps{display:flex;gap:14px;justify-content:center;align-items:baseline;max-width:640px;margin:44px auto 0;padding-top:30px;border-top:1px solid #8a6a4a59;text-align:left}
+.ps b{font-size:26px;flex:none}.ps small{display:block;font-size:.85em;color:#6d5a48;margin-top:6px}
+form,#momente li{background:#fff;border-color:var(--maro);box-shadow:none}
 .cer{margin-bottom:0}#reia{margin-top:14px}
+
+h1 img{filter:brightness(1.18) drop-shadow(0 3px 10px #140000cc)}
+h1{--h:min(25vw,16svh);gap:0}h1 .si{height:calc(var(--h)*.6)}
+@media(min-width:700px){h1{--h:min(9.500vw,21svh);gap:calc(var(--h)*.06)}h1 .si{height:calc(var(--h)*.68)}}
+@media(min-width:700px) and (max-aspect-ratio:4/5){h1{--h:11.500vw}.titlu{font-size:25px}.data{font-size:32px}.oras{font-size:26px}}
+@media(max-width:760px){
+#poveste{padding-top:250px;padding-bottom:150px}.colt{width:150px}.ciorchine{width:140px}
+.nasi::before{margin:0 0 26px}
+.numar{flex-wrap:wrap;gap:20px 24px;max-width:330px;margin:44px auto 40px}.numar div{flex:0 0 146px}.numar b{font-size:56px}
+#timp::before{background-size:170% 100%;background-position:12% 0}
+}
+.ps p{text-wrap:balance}
+@media(min-width:761px){#poveste{padding-block:120px}.colt{width:clamp(110px,calc(50vw - 510px),215px)}.cuvinte{padding-top:30px}}
+@media(min-width:761px) and (max-width:1240px){#poveste{padding-top:190px}}

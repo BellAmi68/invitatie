@@ -10,13 +10,13 @@
 .afara,.dos{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .afara{filter:drop-shadow(0 10px 14px #170000b3)}
 .afara i,.dos i{position:absolute;inset:0}
-.afara i{background:linear-gradient(#cfc9ab59,#fff0 45%,#ffffff73 85%),url(imagini/hartie.webp) #EDEAD7;clip-path:polygon(0 0,100% 0,100% var(--m),53% calc(var(--v) - 2.2%),50% var(--v),47% calc(var(--v) - 2.2%),0 var(--m))}
+.afara i{background:linear-gradient(#dccdb859,#fff0 45%,#ffffff73 85%),url(imagini/hartie.webp) #F7F1E8;clip-path:polygon(0 0,100% 0,100% var(--m),53% calc(var(--v) - 2.2%),50% var(--v),47% calc(var(--v) - 2.2%),0 var(--m))}
 .dos{transform:rotateX(180deg)}
 .dos i{background:linear-gradient(#3b0000,#8a0a0f);clip-path:polygon(0 100%,100% 100%,100% calc(100% - var(--m)),50% calc(100% - var(--v)),0 calc(100% - var(--m)))}
 #plic .pecete{position:absolute;left:50%;top:calc(var(--v) - var(--p)*.12);width:var(--p);height:var(--p);min-height:0;margin:calc(var(--p)/-2);padding:0;border-radius:50%;background:none;box-shadow:none;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .pecete img{width:100%;height:100%;filter:drop-shadow(0 10px 12px #2b0000a6);animation:respira 3.4s ease-in-out infinite}
-.pecete:focus-visible{outline-color:#EDEAD7}
-.indiciu{left:0;right:0;top:calc(var(--v) + var(--p)*.47);text-align:center;font:italic 600 clamp(23px,6vw,30px)/1.2 var(--titlu);color:#EDEAD7;pointer-events:none}
+.pecete:focus-visible{outline-color:#F7F1E8}
+.indiciu{left:0;right:0;top:calc(var(--v) + var(--p)*.47);text-align:center;font:italic 600 clamp(23px,6vw,30px)/1.2 var(--titlu);color:#F7F1E8;pointer-events:none}
 .raza{left:50%;top:var(--v);width:170vmax;height:170vmax;translate:-50% -50%;scale:0;border-radius:50%;pointer-events:none;background:radial-gradient(#fffbe9,#fbe6ae 16%,#e9b96699 34%,#e9b96600 66%)}
 @keyframes respira{50%{transform:scale(1.03)}}
 

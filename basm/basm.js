@@ -9,8 +9,7 @@ const linistit = matchMedia('(prefers-reduced-motion:reduce)').matches, miri = `
 const cuZi = s => mare(zi(s, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }));
 
 const T = { ...D, miri, cuZi: cuZi(D.data) };
-$$('[data-t]').forEach(e => { e.textContent = T[e.dataset.t] || ''; });
-$('[data-alt]').alt = miri;
+$$('[data-t]').forEach(e => { e.textContent = (T[e.dataset.t] || '').replace(/(\S)-(\S)/g, e.closest('.cuvinte') ? '$1\u2011$2' : '$&'); });
 $$('#basm .text>*').forEach((e, i) => e.style.setProperty('--i', i));
 $$('.linii').forEach(e => { e.innerHTML = window.LINII; });
 $('.stele').innerHTML = Array.from({ length: 60 }, () => `<circle cx="${intre(0, 600)}" cy="${intre(0, 170)}" r="${intre(.5, 1.6)}" opacity="${intre(.35, 1)}"/>`).join('');
@@ -18,7 +17,7 @@ $('.stele').innerHTML = Array.from({ length: 60 }, () => `<circle cx="${intre(0,
 // Locul și harta
 const utc = t => new Date(t).toISOString().replace(/[-:]|\.\d+/g, '');
 const leg = (t, h) => { const a = el('a', t); a.href = h; a.target = '_blank'; a.rel = 'noopener'; return a; };
-const HARTA = '<svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#e6e1c8"/><g fill="#d3d8b8"><path d="M0 0H92L70 46 0 58ZM212 130 236 78 320 66V130Z"/></g><g fill="none" stroke="#fffdf4" stroke-linecap="round"><path stroke-width="11" d="M-10 104C70 90 110 70 160 62S270 40 330 8"/><path stroke-width="6" d="M84 -10C100 30 128 48 160 62S196 104 200 140M160 62 240 140M-10 60 84 82"/></g><path fill="#660000" d="M160 64C146 44 141 37 141 28A19 19 0 0 1 179 28C179 37 174 44 160 64Z"/><circle cx="160" cy="28" r="7" fill="#EDEAD7"/></svg>';
+const HARTA = '<svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#e6e1c8"/><g fill="#d3d8b8"><path d="M0 0H92L70 46 0 58ZM212 130 236 78 320 66V130Z"/></g><g fill="none" stroke="#fffdf4" stroke-linecap="round"><path stroke-width="11" d="M-10 104C70 90 110 70 160 62S270 40 330 8"/><path stroke-width="6" d="M84 -10C100 30 128 48 160 62S196 104 200 140M160 62 240 140M-10 60 84 82"/></g><path fill="#660000" d="M160 64C146 44 141 37 141 28A19 19 0 0 1 179 28C179 37 174 44 160 64Z"/><circle cx="160" cy="28" r="7" fill="#F7F1E8"/></svg>';
 D.momente.forEach(m => {
   const li = el('li'), unde = `${m.loc}, ${m.adresa}`, p = el('img'), h = leg('', 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(unde)), l = el('div', '', 'link');
   p.src = m.poza; p.alt = ''; h.className = 'harta'; h.innerHTML = HARTA; h.append(el('span', 'Vezi harta'));
@@ -28,7 +27,7 @@ D.momente.forEach(m => {
 // Numărătoarea
 const cadrane = [0, 1, 2, 3].map(() => { const d = el('div'), b = el('b'), s = el('span'); d.append(b, s); $('.numar').append(d); return [b, s]; });
 const numara = () => { const s = Math.max(0, Math.floor((new Date(D.data) - Date.now()) / 1000));
-  [[Math.floor(s / 86400), 'zi', 'zile'], [Math.floor(s / 3600) % 24, 'oră', 'ore'], [Math.floor(s / 60) % 60, 'minut', 'minute'], [s % 60, 'secundă', 'secunde']].forEach(([n, a, b], i) => { cadrane[i][0].textContent = n; cadrane[i][1].textContent = n === 1 ? a : b; }); };
+  [[Math.floor(s / 86400), 'zi', 'zile'], [Math.floor(s / 3600) % 24, 'oră', 'ore'], [Math.floor(s / 60) % 60, 'minut', 'minute'], [s % 60, 'secundă', 'secunde']].forEach(([n, a, b], i) => { cadrane[i][0].textContent = String(n).padStart(2, '0'); cadrane[i][1].textContent = n === 1 ? a : b; }); };
 setInterval(numara, 1000); numara();
 
 // Filmarea: decupaj înalt pe telefon, lat pe calculator
@@ -79,7 +78,7 @@ $('#reia').addEventListener('click', inchide); inchide();
 // Apariția la derulare
 if (!linistit) {
   const vede = new IntersectionObserver(x => x.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vazut'); vede.unobserve(e.target); } }), { rootMargin: '0px 0px -6%' });
-  $$('section>:is(h2,hr,p,svg,figure,.cartonas,.buchet,form,.ps),.cuvinte>*,.numar>div,#momente>li,.mozaic>img,footer>p,.cer').forEach(e => { const f = [...e.parentElement.children].indexOf(e); e.classList.add('apare'); if (e.matches('.numar>div,.mozaic>img')) e.style.setProperty('--d', f * .12 + 's'); vede.observe(e); });
+  $$('section>:is(h2,hr,p,img,svg,figure,.cartonas,.buchet,form,.ps),.cuvinte>*,.numar>div,#momente>li,.mozaic>img,footer>p,.cer').forEach(e => { const f = [...e.parentElement.children].indexOf(e); e.classList.add('apare'); if (e.matches('.numar>div,.mozaic>img')) e.style.setProperty('--d', f * .12 + 's'); vede.observe(e); });
 }
 document.addEventListener('confirmat', () => { setTimeout(() => { $('#stare').scrollIntoView({ block: 'center' }); if (!linistit) izbucneste(innerWidth / 2, innerHeight * .5, 90, 620); }, 60); });
 

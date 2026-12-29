@@ -13,8 +13,8 @@ window.INVITATIE = {
   mesaj: "Ne-am ales unul pe altul. Apoi i-am ales pe cei cu care vrem să sărbătorim, iar la voi n-am stat pe gânduri.",
   poveste: "Aici vine povestea lor adevărată, în 2-3 propoziții.", // de înlocuit
 
-  familieSus: "Cei care ne-au ținut de mână până aici.",
-  familieJos: "Fără ei, povestea noastră n-ar fi avut început.",
+  familieSus: "„Nimic nu ar fi la fel fără oamenii care ne-au ghidat, susținut și iubit.”",
+  familieJos: "„Le suntem recunoscători pentru sprijinul, înțelepciunea și dragostea lor necondiționată.”",
   parintiMireasa: "Marta și Adrian",
   parintiMire: "Cristina și Gabriel",
   nasi: "Ana și Dumitru Daniel Verdeș",
