@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invitație: plicul vișiniu</title>
+<meta name="claude:search" content="Invitație de nuntă online, variantă de probă în vișiniu și ivoriu: un plic vișiniu pe tot ecranul, cu margine subțire de aur și pecete mare aurie cu trandafir se deschide spre o grădină de basm cu felinare și lumânări, apoi povestea, părinții și nașii, numărătoarea, locul, galeria, confirmarea, semnătura mirilor și un P.S. cu luna plină. Wedding invitation draft with a full-screen envelope.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#660000">
+<link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="plic.css"><link rel="stylesheet" href="plic-visiniu.css">
+<noscript><style>#plic{display:none}</style></noscript>
+</head>
+<body>
+<div id="plic" tabindex="-1" role="dialog" aria-label="Plicul invitației">
+  <div class="buzunar"><div class="linii"></div><div class="linii dr"></div><i class="cuta"></i></div>
+  <div class="raza"></div>
+  <div class="clapa"><div class="afara"><i></i></div><div class="dos"><i></i></div>
+    <button class="pecete" type="button" aria-label="Deschideți invitația"><img src="imagini/pecete-aur.webp" alt=""></button></div>
+  <p class="indiciu">Atingeți pecetea<br>pentru a deschide</p>
+</div>
+<div id="lumina" aria-hidden="true"></div>
+<canvas id="scantei" aria-hidden="true"></canvas>
+
+<header id="basm">
+  <div class="film" aria-hidden="true"></div>
+  <div class="text">
+    <p class="titlu" data-t="titlu"></p>
+    <h1><img src="imagini/isabella.webp" alt="Isabella"> <img class="si" src="imagini/si.webp" alt="&amp;"> <img src="imagini/david.webp" alt="David"></h1>
+    <p class="data" data-t="cuZi"></p>
+    <p class="oras" data-t="oras"></p>
+  </div>
+  <svg class="unda" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path opacity=".45" d="M0 71V26C180 -4 330 6 560 30S980 60 1200 10V71Z"/><path d="M0 71V42C200 12 370 24 600 44S1000 66 1200 26V71Z"/></svg>
+</header>
+<main>
+<section id="poveste">
+  <img class="colt" src="imagini/flori-colt.webp" alt=""><img class="ciorchine" src="imagini/flori-ciorchine.webp" alt="">
+  <div class="cuvinte"><h2>Bine ați venit în povestea noastră</h2><hr><p class="salut" data-t="salut"></p><p class="mare" data-t="mesaj"></p><p class="deScris" data-t="poveste"></p></div>
+  <figure><img class="arcada" src="poze/dans.jpg" alt="Doi miri dansând seara sub becuri, imagine de exemplu"><img class="rotund" src="poze/inel.jpg" alt="Inelul de logodnă, imagine de exemplu"></figure>
+</section>
+<section id="oameni">
+  <h2>Cu drag, alături de noi...</h2><hr>
+  <p class="soapta" data-t="familieSus"></p>
+  <div class="cartonas">
+    <dl><div><dt>Părinții miresei</dt><dd data-t="parintiMireasa"></dd></div><div><dt>Părinții mirelui</dt><dd data-t="parintiMire"></dd></div>
+    <div class="nasi"><dt>Nașii noștri</dt><dd data-t="nasi"></dd></div></dl>
+    <img src="imagini/flori-buchet.webp" alt="">
+  </div>
+  <p class="soapta" data-t="familieJos"></p>
+</section>
+<section id="timp"><h2>Au mai rămas...</h2><div class="numar"></div><p class="soapta">„Fiecare zi ne aduce mai aproape de momentul nostru.”</p><img src="imagini/flori-floare.webp" alt=""></section>
+<section id="program"><h2>Când și unde</h2><hr><ol id="momente"></ol></section>
+<section id="galerie"><h2>Câteva clipe cu noi</h2><hr>
+  <div class="mozaic"><img src="poze/seara.jpg" alt="Miri dansând la apus"><img src="poze/priviri.jpg" alt="Miri privindu-se"><img src="poze/miri.jpg" alt="Mireasă cu buchet lângă mire"><img src="poze/brate.jpg" alt="Mâinile mirilor"><img src="poze/imbratisare.jpg" alt="Îmbrățișare la apus"><img src="poze/soapta.jpg" alt="Cuplu la masă, lângă trandafiri albi"></div>
+  <p class="deScris">Imaginile sunt exemple. Aici vin fotografiile lor.</p>
+</section>
+<section id="confirmare">
+  <h2>Vă rezervăm locul la masă?</h2><hr>
+  <form id="formular" novalidate>
+    <p id="termen"></p>
+    <label>Nume și prenume<input id="nume" name="nume" autocomplete="name" maxlength="100" required></label>
+    <fieldset><legend>Răspunsul vostru</legend>
+      <label class="alege"><input type="radio" name="participa" id="participaDa" value="Da" checked><span>Da, venim</span></label>
+      <label class="alege"><input type="radio" name="participa" id="participaNu" value="Nu"><span>Nu putem veni</span></label>
+    </fieldset>
+    <div id="detalii">
+      <label>Adulți<select id="adulti" name="adulti"><option>1</option><option>2</option></select></label>
+      <label>Copii<select id="copii" name="copii"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      <label class="doi lat">Cine vine cu voi?<input id="partener" name="partener" maxlength="100"></label>
+      <label><span id="etMeniu">Meniul preferat</span><select id="meniu" name="meniu"></select></label>
+      <label class="doi">Meniul celei de-a doua persoane<select id="meniu2" name="meniu2"></select></label>
+      <label id="blocCazare" class="lat">Aveți nevoie de cazare?<select id="cazare" name="cazare"><option>Nu</option><option>Da</option></select></label>
+    </div>
+    <label>Alergii, o melodie de pus neapărat sau un gând pentru noi<textarea id="mesajInvitat" name="mesaj" rows="3" maxlength="1000"></textarea></label>
+    <label>Telefon sau email, dacă trebuie să vă contactăm (opțional)<input id="contactInvitat" name="contact" maxlength="120"></label>
+    <label class="capcana" aria-hidden="true">Nu completa<input id="site" name="site" tabindex="-1" autocomplete="off"></label>
+    <button id="trimite">Trimite răspunsul</button>
+    <p id="stare" role="status"></p>
+    <p class="nota">Datele sunt folosite doar pentru organizarea nunții și le văd numai mirii și familia.</p>
+  </form>
+</section>
+<section id="semnatura">
+  <p class="incheiere" data-t="incheiere"></p>
+  <p class="cuDrag">Cu drag,</p>
+  <p class="semn" data-t="miri"></p>
+  <div class="ps"><b>P.S.</b><p><span data-t="luna"></span><small data-t="lunaDetaliu"></small></p></div>
+</section>
+</main>
+<footer>
+<div class="cer" aria-hidden="true"><canvas></canvas><img class="luna" src="imagini/luna.webp" alt=""><div class="gradina"><picture><source media="(max-width:1000px)" srcset="imagini/gradina-inalt.webp"><img src="imagini/gradina-lat.webp" alt=""></picture><i></i><i></i></div><svg class="unda" viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="M0 -1V28C200 58 370 46 600 26S1000 4 1200 44V-1Z"/></svg></div>
+<button id="reia" type="button">Revedeți deschiderea plicului</button>
+<p class="nota">Pagină de probă: formularul nu trimite nimic. <span id="credite"></span></p>
+</footer>
+<button id="muzica" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="tacut" d="M3 3l18 18"/></svg><span>Pornește muzica</span></button>
+<script src="date.js"></script>
+<script src="linii.js"></script>
+<script src="formular.js"></script>
+<script src="muzica.js"></script>
+<script src="basm.js"></script>
+<script src="cer.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,t={};addEventListener('input',e=>{if(!e.target.id)return;t[e.target.id]=1;h?.snapshot(()=>Object.keys(t).filter($).map(i=>[i,v($(i))]))},true);h?.ready?.(d=>{Array.isArray(d)&&d.forEach(([i,b])=>{const e=$(i);if(!e)return;if(b===!!b)e.checked=b;else e.value=b;e.dispatchEvent(new Event('change',{bubbles:true}))})})</script>
+</body>
+</html>

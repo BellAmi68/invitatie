@@ -1,0 +1,10 @@
+/* Varianta 2 a plicului: aceeași culoare peste tot, fără flori, clapa se distinge printr-o margine subțire de aur.
+   Se încarcă după plic.css, din plic-visiniu.html. Varianta 1 rămâne în index.html. */
+#plic{--g:3px}
+.linii{display:none}
+.buzunar{background:radial-gradient(ellipse 100% 75% at 50% 42%,#ffffff12,#0000 60%,#00000047),url(imagini/hartie.webp) #660000;background-blend-mode:normal,multiply}
+.afara{filter:drop-shadow(0 7px 10px #1700008c)}
+.afara i{background:linear-gradient(90deg,#a87b32,#f0d596 22%,#c79a4b 42%,#f6e2ae 50%,#c79a4b 58%,#f0d596 78%,#a87b32)}
+.afara::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000003d,#0000 40%,#ffffff14),url(imagini/hartie.webp) #660000;background-blend-mode:normal,multiply;
+clip-path:polygon(0 0,100% 0,100% calc(var(--m) - var(--g)),53% calc(var(--v) - 2.2% - var(--g)),50% calc(var(--v) - var(--g)),47% calc(var(--v) - 2.2% - var(--g)),0 calc(var(--m) - var(--g)))}
+@media(max-aspect-ratio:4/5){#plic{--g:5px}}
