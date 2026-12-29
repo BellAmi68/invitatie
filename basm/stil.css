@@ -1,0 +1,117 @@
+@font-face{font-family:"Pinyon Script";src:url(fonturi/pinyon-script-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"Pinyon Script";src:url(fonturi/pinyon-script-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+@font-face{font-family:"Cormorant";src:url(fonturi/cormorant-latin-ext-wght-normal.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"Cormorant";src:url(fonturi/cormorant-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+@font-face{font-family:"Cormorant";src:url(fonturi/cormorant-latin-ext-wght-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"Cormorant";src:url(fonturi/cormorant-latin-wght-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+@font-face{font-family:"Mulish";src:url(fonturi/mulish-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 1000;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20C0}
+@font-face{font-family:"Mulish";src:url(fonturi/mulish-latin-wght-normal.woff2) format("woff2");font-weight:200 1000;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC}
+:root{color-scheme:light;--vin:#660000;--ivoriu:#EDEAD7;--foaie:#fbf9ef;--cerneala:#3b0000;--aur:#c9a25a;--aurInchis:#7d5a1c;--titlu:Cormorant,Georgia,serif;--scris:"Pinyon Script","Snell Roundhand",cursive}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--ivoriu)}
+body{margin:0;background:var(--ivoriu);color:var(--cerneala);font:16.5px/1.6 Mulish,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,dl,dd,figure{margin:0;padding:0}img{display:block}[hidden]{display:none!important}
+h2{font:500 clamp(36px,5.5vw,54px)/1.08 var(--titlu);color:var(--vin);text-align:center;text-wrap:balance}
+hr{width:120px;height:1px;border:0;margin:18px auto 22px;background:linear-gradient(90deg,#0000,var(--aur),#0000)}
+section{position:relative;padding:clamp(56px,8vw,100px) max(5vw,20px)}
+:focus-visible{outline:3px solid var(--aur);outline-offset:3px}
+button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 28px;border:0;border-radius:8px;background:var(--vin);color:var(--ivoriu);font:600 16.5px Mulish,sans-serif;cursor:pointer}
+button:hover{background:#850c0c}button:disabled{opacity:.6;cursor:wait}
+.soapta,.mare{font:italic 500 clamp(21px,2.6vw,25px)/1.45 var(--titlu);text-align:center;text-wrap:balance}
+.deScris{font-size:15px;text-align:center;color:#6d4a3a;margin-top:20px}
+
+/* Antetul */
+#basm{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;isolation:isolate;background:#2b0000;color:#fffbee;text-align:center}
+.film{position:absolute;inset:0;z-index:-1}.film :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 75% 36% at 50% 58%,#2b0000b8,#2b000000),linear-gradient(#66000059,#66000026 35%,#3b0000a6)}
+.text{padding:26vh 18px 14vh;display:grid;gap:14px;justify-items:center;text-shadow:0 1px 14px #1f0000b3}
+.titlu{font:600 clamp(16.5px,2vw,22px)/1.5 var(--titlu);letter-spacing:.16em;text-transform:uppercase;text-wrap:balance}
+h1{font:400 clamp(70px,20vw,96px)/.95 var(--scris)}h1 span{display:block}h1 i{font:italic 400 .42em/1.1 var(--titlu);color:#f3dca4}
+.data{font:600 clamp(23px,2.6vw,28px)/1.3 var(--titlu)}.oras{font:italic 500 21px/1.2 var(--titlu)}
+@media(min-width:700px){h1{font-size:clamp(90px,10.5vw,150px);white-space:nowrap;padding:.05em 0}h1 span{display:inline}}
+.unda{position:absolute;left:0;width:100%;height:clamp(34px,6vw,76px);fill:var(--ivoriu)}#basm .unda{bottom:-1px}
+
+/* Povestea */
+#poveste{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:center;padding-inline:max(5vw,20px,calc(50vw - 560px))}
+.cuvinte{position:relative}.mare{font-style:normal;font-size:clamp(26px,3.2vw,34px);line-height:1.28}
+.buchet{position:absolute;left:-90px;top:-60px;width:min(300px,34vw);aspect-ratio:810/650;transform:rotate(100deg);opacity:.95;pointer-events:none}.buchet img{position:absolute;inset:0;width:100%;height:100%}
+figure{position:relative;padding-bottom:90px}
+.arcada{width:100%;aspect-ratio:8/6;object-fit:cover;border-radius:clamp(60px,9vw,120px) clamp(60px,9vw,120px) 4px 4px}
+.rotund{position:absolute;left:50%;bottom:0;translate:-50% 0;width:clamp(150px,17vw,200px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--ivoriu)}
+
+/* Părinții și nașii */
+#oameni{text-align:center}.funda{width:150px;display:block;margin:0 auto 14px}
+.cartonas{position:relative;max-width:760px;margin:34px auto;padding:46px clamp(16px,4vw,50px) 30px;background:var(--foaie);border:1px solid var(--aur);border-radius:22px;box-shadow:0 14px 40px #3b00001a}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:64px 20px}.nasi{grid-column:1/-1}
+dt{font:700 13.5px/1.3 Mulish,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--aurInchis)}
+dd{font:400 clamp(31px,5vw,42px)/1.15 var(--scris);color:var(--vin);margin-top:8px}
+.inima{position:absolute;left:50%;top:0;width:30px;translate:-50% 0;fill:none;stroke:var(--aur);stroke-width:1.5;background:var(--ivoriu);padding:0 2px;margin-top:-14px}
+.cartonas>img{width:min(300px,80%);margin:22px auto 0}
+
+/* Numărătoarea */
+#timp{background:radial-gradient(ellipse 34% 40% at 24% 46%,#66000030,#0000),radial-gradient(ellipse 30% 46% at 78% 54%,#8a0a0f2b,#0000),radial-gradient(ellipse 26% 30% at 52% 30%,#c9a25a33,#0000)}
+.numar{display:flex;justify-content:center;gap:clamp(8px,3vw,34px);margin:36px 0 30px}
+.numar div{flex:0 1 150px;aspect-ratio:1;border-radius:50%;display:grid;align-content:center;justify-items:center;background:var(--foaie);border:1px solid var(--aur);outline:1px solid #c9a25a80;outline-offset:4px}
+.numar b{font:500 clamp(29px,5.6vw,60px)/1 var(--titlu);color:var(--vin);font-variant-numeric:lining-nums tabular-nums}.numar span{font-size:clamp(12.5px,1.6vw,15px)}
+
+/* Locul */
+#momente{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:28px;margin-top:10px}
+#momente li{width:min(420px,100%);background:var(--foaie);border:1px solid var(--aur);border-radius:22px;padding:24px 20px 14px;text-align:center;box-shadow:0 14px 40px #3b00001a}
+h3{font:600 29px/1.15 var(--titlu);color:var(--vin);margin-bottom:16px}
+#momente li>img{width:100%;aspect-ratio:20/10;object-fit:cover;border-radius:16px;margin-bottom:16px}
+.loc{font:600 25px/1.2 var(--titlu)}.cand{font-weight:700;margin-top:8px}
+.harta{position:relative;display:block;margin-top:16px;border-radius:14px;overflow:hidden;border:1px solid #d6c79c}.harta svg{display:block;width:100%;height:130px}
+.harta span{position:absolute;left:10px;top:10px;background:var(--foaie);color:var(--vin);font-weight:700;font-size:15px;padding:5px 12px;border-radius:8px}
+.link a{display:inline-flex;align-items:center;min-height:48px;color:var(--vin);font-weight:700;text-underline-offset:4px}
+
+/* Galeria */
+.mozaic{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;max-width:980px;margin:0 auto}
+.mozaic img{width:100%;height:100%;object-fit:cover;border-radius:10px;grid-column:span 2;aspect-ratio:4/3}
+.mozaic img:nth-child(1){grid-column:span 3;grid-row:span 2;aspect-ratio:auto}.mozaic img:nth-child(-n+3):not(:first-child){grid-column:span 3;aspect-ratio:3/2}
+
+/* Confirmarea */
+form{max-width:620px;margin:10px auto 0;background:var(--foaie);border:1px solid var(--aur);border-radius:22px;padding:34px clamp(18px,5vw,44px) 28px;display:grid;gap:20px;box-shadow:0 14px 40px #3b00001a}
+#termen,#stare,form .nota{text-align:center}#termen:empty,#stare:empty{display:none}
+form label{display:grid;gap:6px;font-weight:600;align-content:end}
+#detalii{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.lat{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:50px;padding:10px 12px;font:400 16px Mulish,sans-serif;color:var(--cerneala);background:#fff;border:1.5px solid #a98c62;border-radius:8px}
+[aria-invalid=true]{border-color:#b3122f;box-shadow:0 0 0 2px #b3122f40}
+fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}legend{padding:0 0 6px;font-weight:600}
+form .alege{position:relative;display:block}.alege input{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.alege span{display:grid;place-items:center;text-align:center;min-height:54px;padding:8px;border:1.5px solid #a98c62;border-radius:8px;background:#fff}
+.alege input:checked+span{background:var(--vin);border-color:var(--vin);color:var(--ivoriu)}.alege input:focus-visible+span{outline:3px solid var(--aur);outline-offset:2px}
+.capcana{position:absolute;left:-9999px}
+#stare{font-weight:700;padding:14px;border-radius:8px;background:var(--ivoriu)}.nota{font-size:14px;color:#6d4a3a}
+
+/* Încheierea cu luna plină */
+footer{background:var(--vin);color:var(--ivoriu);text-align:center;padding:0 20px 90px}
+.cer{position:relative;height:clamp(300px,42vw,420px);margin:0 -20px 34px;overflow:hidden;background:linear-gradient(#1f0000,#4a0000 60%,#8a1a1a)}
+.cer .unda{top:-1px}.stele{position:absolute;inset:0;width:100%;height:85%;fill:#f7ecc8}
+.luna{position:absolute;left:50%;top:27%;width:clamp(125px,18vw,175px);translate:-50% 0;overflow:visible;filter:drop-shadow(0 0 28px #ecd9a099);transition:translate 4.5s cubic-bezier(.2,.7,.2,1)}
+.cer.apare{opacity:1!important;translate:none!important}.cer.apare:not(.vazut) .luna{translate:-50% 320px}
+.dealuri{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(50px,8vw,90px);fill:var(--vin)}
+.lunaText{font:500 clamp(28px,4.4vw,44px)/1.2 var(--titlu);color:#f3dca4;max-width:18em;margin:0 auto 10px;text-wrap:balance}
+.incheiere{font:italic 500 clamp(22px,3vw,28px)/1.35 var(--titlu);margin:44px auto 12px}
+.semn{font:400 clamp(46px,9vw,72px)/1.15 var(--scris);color:#f3dca4}
+#reia{margin:30px 0 22px;background:none;border:1px solid var(--aur)}#reia:hover{background:#850c0c}
+footer .nota{color:#e6d3bd;max-width:60em;margin-inline:auto}footer a{color:inherit}
+
+#muzica{position:fixed;right:14px;bottom:16px;z-index:40;gap:8px;min-height:48px;padding:6px 18px 6px 14px;border-radius:24px;background:var(--foaie);color:var(--vin);border:1px solid var(--aur);box-shadow:0 6px 18px #1c040f59;font-size:15px}
+#muzica:hover{background:var(--ivoriu)}#muzica svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#muzica .tacut{display:none}#muzica.mic[aria-pressed=false] .tacut{display:block}
+#muzica.mic{width:48px;padding:0;justify-content:center}#muzica.mic span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.apare{opacity:0;translate:0 30px;transition:opacity .9s var(--d,0s),translate 1s var(--d,0s) cubic-bezier(.2,.7,.2,1)}.apare.vazut{opacity:1;translate:0 0}
+@media(max-width:760px){
+#poveste{grid-template-columns:minmax(0,1fr);padding-top:150px}.buchet{width:230px;left:-70px;top:-40px}
+dl{grid-template-columns:1fr;gap:26px}
+.mozaic{grid-template-columns:repeat(2,1fr)}.mozaic img,.mozaic img:nth-child(-n+3):not(:first-child){grid-column:span 1;aspect-ratio:1}.mozaic img:nth-child(1){grid-column:span 1;grid-row:span 2}.mozaic img:nth-child(4){grid-column:span 2;aspect-ratio:2/1}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Lumina din antet: vișiniu înmulțit peste filmare, ca soarele să rămână cald, și umbră sub text */
+.film::before{content:"";position:absolute;inset:0;z-index:1;mix-blend-mode:multiply;background:linear-gradient(#f3cfa2,#e0a070 34%,#94423a 58%,#5a0d0d)}
+.film::after{z-index:1;background:radial-gradient(ellipse 80% 34% at 50% 62%,#2b000099,#2b000000)}
+.text{padding:36svh 18px 12svh}h1 i{line-height:.8}
+dd{text-wrap:balance}
+@media(min-width:700px){.text{padding-top:34svh}}
