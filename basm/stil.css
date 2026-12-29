@@ -181,3 +181,19 @@ h1{--h:min(25vw,16svh);gap:0}h1 .si{height:calc(var(--h)*.6)}
 #momente li>p{text-wrap:balance}
 @media(min-width:761px){#momente li{width:min(350px,48%)}}
 @media(min-width:1000px){#momente{flex-wrap:nowrap}#momente li{width:auto;flex:0 1 372px}}
+
+/* Finalul: cer înstelat 3D (cer.js), luna și grădina cu felinare */
+footer{background:#1b0403}
+.cer{height:clamp(560px,96svh,900px);background:radial-gradient(ellipse 70% 40% at 50% 34%,#6b1c1c80,#0000),linear-gradient(#0d0003,#2a0306 45%,#6a1c12 72%,#1b0403 88%)}
+.cer canvas{position:absolute;inset:0;width:100%;height:100%}
+.cer .luna{top:16%;width:clamp(170px,19vw,270px);height:auto;filter:drop-shadow(0 0 26px #ffe3b0a6) drop-shadow(0 0 90px #ffc98066);transform:translate(calc(var(--px,0)*-12px),calc(var(--py,0)*-9px))}
+.cer.apare:not(.vazut) .luna{translate:-50% 420px}
+.gradina{position:absolute;left:50%;bottom:-2px;width:max(100%,1180px);translate:-50% 0;transform:translate(calc(var(--px,0)*10px),calc(var(--py,0)*6px)) scale(1.025);transform-origin:50% 100%}
+.gradina img{width:100%;height:auto}
+.gradina i{position:absolute;width:26%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(#ffb85259,#ff9a3022 40%,#0000 68%);mix-blend-mode:screen;animation:palpaie 3.7s ease-in-out infinite}
+.gradina i:nth-of-type(1){left:10.8%;top:34%}.gradina i:nth-of-type(2){left:92%;top:47%;animation-duration:4.6s;animation-delay:-1.9s}
+@keyframes palpaie{0%,100%{opacity:.75}18%{opacity:1}31%{opacity:.68}52%{opacity:.95}70%{opacity:.62}84%{opacity:1}}
+@media(max-width:760px){.cer{height:clamp(540px,88svh,760px)}.cer .luna{top:18%}.gradina{width:max(124%,480px)}}
+@media(min-width:761px) and (max-width:1000px){.gradina{width:104%}}
+@media(max-width:1000px){.gradina i{width:44%}.gradina i:nth-of-type(1){left:19.6%}.gradina i:nth-of-type(2){left:85.5%}}
+@media(prefers-reduced-motion:reduce){.gradina i{animation:none}}

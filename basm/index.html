@@ -86,7 +86,7 @@
 </section>
 </main>
 <footer>
-<div class="cer" aria-hidden="true"><svg class="stele" viewBox="0 0 600 200" preserveAspectRatio="xMidYMid slice"></svg><svg class="luna" viewBox="0 0 120 120"><defs><radialGradient id="aurLuna" cx=".38" cy=".34" r=".75"><stop offset="0" stop-color="#fffdf0"/><stop offset=".55" stop-color="#F7F1E8"/><stop offset="1" stop-color="#cbb07a"/></radialGradient></defs><circle cx="60" cy="60" r="56" fill="url(#aurLuna)"/><g fill="#a98f62" opacity=".32"><ellipse cx="42" cy="40" rx="17" ry="13"/><ellipse cx="66" cy="33" rx="10" ry="8"/><ellipse cx="80" cy="47" rx="11" ry="9"/><ellipse cx="36" cy="66" rx="12" ry="15"/><ellipse cx="92" cy="66" rx="6" ry="9"/><ellipse cx="58" cy="88" rx="8" ry="5"/></g></svg><svg class="dealuri" viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 91V52C160 18 300 20 460 48S760 74 900 38 1110 22 1200 44V91Z"/></svg><svg class="unda" viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="M0 -1V28C200 58 370 46 600 26S1000 4 1200 44V-1Z"/></svg></div>
+<div class="cer" aria-hidden="true"><canvas></canvas><img class="luna" src="imagini/luna.webp" alt=""><div class="gradina"><picture><source media="(max-width:1000px)" srcset="imagini/gradina-inalt.webp"><img src="imagini/gradina-lat.webp" alt=""></picture><i></i><i></i></div><svg class="unda" viewBox="0 0 1200 70" preserveAspectRatio="none"><path d="M0 -1V28C200 58 370 46 600 26S1000 4 1200 44V-1Z"/></svg></div>
 <button id="reia" type="button">Revedeți deschiderea plicului</button>
 <p class="nota">Pagină de probă: formularul nu trimite nimic. <span id="credite"></span></p>
 </footer>
@@ -96,6 +96,7 @@
 <script src="formular.js"></script>
 <script src="muzica.js"></script>
 <script src="basm.js"></script>
+<script src="cer.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,t={};addEventListener('input',e=>{if(!e.target.id)return;t[e.target.id]=1;h?.snapshot(()=>Object.keys(t).filter($).map(i=>[i,v($(i))]))},true);h?.ready?.(d=>{Array.isArray(d)&&d.forEach(([i,b])=>{const e=$(i);if(!e)return;if(b===!!b)e.checked=b;else e.value=b;e.dispatchEvent(new Event('change',{bubbles:true}))})})</script>
 </body>
 </html>

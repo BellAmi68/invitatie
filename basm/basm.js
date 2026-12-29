@@ -12,7 +12,6 @@ const T = { ...D, miri, cuZi: cuZi(D.data) };
 $$('[data-t]').forEach(e => { e.textContent = (T[e.dataset.t] || '').replace(/(\S)-(\S)/g, e.closest('.cuvinte') ? '$1\u2011$2' : '$&'); });
 $$('#basm .text>*').forEach((e, i) => e.style.setProperty('--i', i));
 $$('.linii').forEach(e => { e.innerHTML = window.LINII; });
-$('.stele').innerHTML = Array.from({ length: 60 }, () => `<circle cx="${intre(0, 600)}" cy="${intre(0, 170)}" r="${intre(.5, 1.6)}" opacity="${intre(.35, 1)}"/>`).join('');
 
 // Locul și harta
 const utc = t => new Date(t).toISOString().replace(/[-:]|\.\d+/g, '');
@@ -86,5 +85,5 @@ document.addEventListener('confirmat', () => { setTimeout(() => { $('#stare').sc
 
 // Autorii filmărilor și fotografiilor (Pexels, licență gratuită)
 const A = [['Orhan Pergel', 'charming-evening-dance-under-string-lights-32009248'], ['Agung Pandit Wiguna', 'romantic-engagement-couple-showing-ring-30190505'], ['Alexander Mass', 'romantic-outdoor-wedding-dance-at-sunset-31252870'], ['Oğuz Uğur', 'a-bride-and-groom-are-standing-in-the-grass-19211601'], ['Airam Dato-on', 'elegant-outdoor-wedding-dance-inspiration-34519848'], ['Jep Gambardella', 'couple-hugging-each-other-5106777'], ['Lino Lallone', 'dropping-a-ring-in-a-desk-with-flowers-6691052'], ['Mikhail Nilov', 'close-up-view-of-a-lighted-candle-being-blown-7707972'], ['Marian Croitoru', 'indulge-in-the-romantic-ambiance-of-an-italian-villa-adorned-with-exquisite-wedding-decor-this-stock-footage-captures-the-charm-and-elegance-of-a-dreamy-celebration-amidst-the-scenic-beau-20203962']];
-$('#credite').append('Decorul din antet este generat digital. Fotografii gratuite de pe Pexels, de: '); A.forEach(([n, u], i) => $('#credite').append(i ? ', ' : '', leg(n, `https://www.pexels.com/video/${u}/`)));
+$('#credite').append('Decorul cu felinare este generat digital. Fotografii gratuite de pe Pexels, de: '); A.forEach(([n, u], i) => $('#credite').append(i ? ', ' : '', leg(n, `https://www.pexels.com/video/${u}/`)));
 }
