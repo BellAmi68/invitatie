@@ -95,5 +95,6 @@
 <script src="formular.js"></script>
 <script src="muzica.js"></script>
 <script src="basm.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,t={};addEventListener('input',e=>{if(!e.target.id)return;t[e.target.id]=1;h?.snapshot(()=>Object.keys(t).filter($).map(i=>[i,v($(i))]))},true);h?.ready?.(d=>{Array.isArray(d)&&d.forEach(([i,b])=>{const e=$(i);if(!e)return;if(b===!!b)e.checked=b;else e.value=b;e.dispatchEvent(new Event('change',{bubbles:true}))})})</script>
 </body>
 </html>
