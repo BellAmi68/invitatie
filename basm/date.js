@@ -19,7 +19,11 @@ window.INVITATIE = {
   parintiMire: "Cristina și Gabriel",
   nasi: "Ana și Dumitru Daniel Verdeș",
 
+  // Cât timp „ora” este goală, caseta arată textul din „curand”. Exemplu de completare:
+  // { titlu: "Cununia civilă", ora: "2027-07-17T12:00:00+03:00", minute: 60, loc: "Numele locului", adresa: "Strada, orașul", poza: "poze/verighete.jpg" }
   momente: [
+    { titlu: "Cununia civilă", ora: "", minute: 60, loc: "", adresa: "", curand: "Ora și locul, în curând", poza: "poze/verighete.jpg" },
+    { titlu: "Cununia religioasă", ora: "", minute: 90, loc: "", adresa: "", curand: "Ora și locul, în curând", poza: "poze/lumanare.jpg" },
     { titlu: "Sărbătoarea nunții", ora: "2027-07-18T18:00:00+03:00", minute: 540, loc: "Diamond Ballroom", adresa: "Comuna Mogoșești, 707335, județul Iași", poza: "poze/sala.jpg" }
   ],
 

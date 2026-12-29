@@ -20,7 +20,9 @@ const leg = (t, h) => { const a = el('a', t); a.href = h; a.target = '_blank'; a
 const HARTA = '<svg viewBox="0 0 320 130" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="130" fill="#e6e1c8"/><g fill="#d3d8b8"><path d="M0 0H92L70 46 0 58ZM212 130 236 78 320 66V130Z"/></g><g fill="none" stroke="#fffdf4" stroke-linecap="round"><path stroke-width="11" d="M-10 104C70 90 110 70 160 62S270 40 330 8"/><path stroke-width="6" d="M84 -10C100 30 128 48 160 62S196 104 200 140M160 62 240 140M-10 60 84 82"/></g><path fill="#660000" d="M160 64C146 44 141 37 141 28A19 19 0 0 1 179 28C179 37 174 44 160 64Z"/><circle cx="160" cy="28" r="7" fill="#F7F1E8"/></svg>';
 D.momente.forEach(m => {
   const li = el('li'), unde = `${m.loc}, ${m.adresa}`, p = el('img'), h = leg('', 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(unde)), l = el('div', '', 'link');
-  p.src = m.poza; p.alt = ''; h.className = 'harta'; h.innerHTML = HARTA; h.append(el('span', 'Vezi harta'));
+  p.src = m.poza; p.alt = '';
+  if (!m.ora) { li.append(el('h3', m.titlu), p, el('p', m.curand, 'curand')); $('#momente').append(li); return; }
+  h.className = 'harta'; h.innerHTML = HARTA; h.append(el('span', 'Vezi harta'));
   l.append(leg('Pune în calendar', 'https://calendar.google.com/calendar/render?' + new URLSearchParams({ action: 'TEMPLATE', text: `${m.titlu}: ${miri}`, dates: `${utc(m.ora)}/${utc(+new Date(m.ora) + m.minute * 6e4)}`, location: unde, ctz: TZ })));
   li.append(el('h3', m.titlu), p, el('p', m.loc, 'loc'), el('p', m.adresa), el('p', `${cuZi(m.ora)}, ora ${zi(m.ora, { hour: '2-digit', minute: '2-digit' })}`, 'cand'), h, l); $('#momente').append(li); });
 
@@ -83,6 +85,6 @@ if (!linistit) {
 document.addEventListener('confirmat', () => { setTimeout(() => { $('#stare').scrollIntoView({ block: 'center' }); if (!linistit) izbucneste(innerWidth / 2, innerHeight * .5, 90, 620); }, 60); });
 
 // Autorii filmărilor și fotografiilor (Pexels, licență gratuită)
-const A = [['Orhan Pergel', 'charming-evening-dance-under-string-lights-32009248'], ['Agung Pandit Wiguna', 'romantic-engagement-couple-showing-ring-30190505'], ['Alexander Mass', 'romantic-outdoor-wedding-dance-at-sunset-31252870'], ['Oğuz Uğur', 'a-bride-and-groom-are-standing-in-the-grass-19211601'], ['Airam Dato-on', 'elegant-outdoor-wedding-dance-inspiration-34519848'], ['Jep Gambardella', 'couple-hugging-each-other-5106777'], ['Marian Croitoru', 'indulge-in-the-romantic-ambiance-of-an-italian-villa-adorned-with-exquisite-wedding-decor-this-stock-footage-captures-the-charm-and-elegance-of-a-dreamy-celebration-amidst-the-scenic-beau-20203962']];
+const A = [['Orhan Pergel', 'charming-evening-dance-under-string-lights-32009248'], ['Agung Pandit Wiguna', 'romantic-engagement-couple-showing-ring-30190505'], ['Alexander Mass', 'romantic-outdoor-wedding-dance-at-sunset-31252870'], ['Oğuz Uğur', 'a-bride-and-groom-are-standing-in-the-grass-19211601'], ['Airam Dato-on', 'elegant-outdoor-wedding-dance-inspiration-34519848'], ['Jep Gambardella', 'couple-hugging-each-other-5106777'], ['Lino Lallone', 'dropping-a-ring-in-a-desk-with-flowers-6691052'], ['Mikhail Nilov', 'close-up-view-of-a-lighted-candle-being-blown-7707972'], ['Marian Croitoru', 'indulge-in-the-romantic-ambiance-of-an-italian-villa-adorned-with-exquisite-wedding-decor-this-stock-footage-captures-the-charm-and-elegance-of-a-dreamy-celebration-amidst-the-scenic-beau-20203962']];
 $('#credite').append('Decorul din antet este generat digital. Fotografii gratuite de pe Pexels, de: '); A.forEach(([n, u], i) => $('#credite').append(i ? ', ' : '', leg(n, `https://www.pexels.com/video/${u}/`)));
 }
