@@ -10,6 +10,7 @@ const cuZi = s => mare(zi(s, { weekday: 'long', day: 'numeric', month: 'long', y
 
 const T = { ...D, miri, cuZi: cuZi(D.data) };
 $$('[data-t]').forEach(e => { e.textContent = T[e.dataset.t] || ''; });
+$('[data-alt]').alt = miri;
 $$('#basm .text>*').forEach((e, i) => e.style.setProperty('--i', i));
 $$('.linii').forEach(e => { e.innerHTML = window.LINII; });
 $('.stele').innerHTML = Array.from({ length: 60 }, () => `<circle cx="${intre(0, 600)}" cy="${intre(0, 170)}" r="${intre(.5, 1.6)}" opacity="${intre(.35, 1)}"/>`).join('');
@@ -32,7 +33,7 @@ setInterval(numara, 1000); numara();
 
 // Filmarea: decupaj înalt pe telefon, lat pe calculator
 const film = $('.film'), inalt = matchMedia('(max-aspect-ratio:4/5)');
-const pune = () => { const f = 'fundal/luminis-' + (inalt.matches ? 'inalt' : 'lat'), p = el('img'); p.src = f + '.jpg'; p.alt = ''; film.replaceChildren(p); if (linistit) return;
+const pune = () => { const f = 'fundal/felinare-' + (inalt.matches ? 'inalt' : 'lat'), p = el('img'); p.src = f + '.jpg'; p.alt = ''; film.replaceChildren(p); if (linistit) return;
   const v = el('video'); v.muted = v.loop = v.playsInline = true; v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.poster = p.src; v.src = f + '.mp4'; film.append(v); };
 pune(); inalt.addEventListener('change', pune);
 let sus = true;
@@ -78,11 +79,11 @@ $('#reia').addEventListener('click', inchide); inchide();
 // Apariția la derulare
 if (!linistit) {
   const vede = new IntersectionObserver(x => x.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vazut'); vede.unobserve(e.target); } }), { rootMargin: '0px 0px -6%' });
-  $$('section>:is(h2,hr,p,svg,figure,.cartonas,.buchet,form),.cuvinte>*,.numar>div,#momente>li,.mozaic>img,footer>p,.cer').forEach(e => { const f = [...e.parentElement.children].indexOf(e); e.classList.add('apare'); if (e.matches('.numar>div,.mozaic>img')) e.style.setProperty('--d', f * .12 + 's'); vede.observe(e); });
+  $$('section>:is(h2,hr,p,svg,figure,.cartonas,.buchet,form,.ps),.cuvinte>*,.numar>div,#momente>li,.mozaic>img,footer>p,.cer').forEach(e => { const f = [...e.parentElement.children].indexOf(e); e.classList.add('apare'); if (e.matches('.numar>div,.mozaic>img')) e.style.setProperty('--d', f * .12 + 's'); vede.observe(e); });
 }
 document.addEventListener('confirmat', () => { setTimeout(() => { $('#stare').scrollIntoView({ block: 'center' }); if (!linistit) izbucneste(innerWidth / 2, innerHeight * .5, 90, 620); }, 60); });
 
 // Autorii filmărilor și fotografiilor (Pexels, licență gratuită)
-const A = [['Matthias Groeneveld', 'dolly-shot-of-the-sunlight-6327827'], ['Ron Lach', 'a-woman-leaning-on-a-man-s-shoulder-10220214'], ['Mikhail Nilov', 'a-female-person-holding-a-bouquet-of-flowers-8246802'], ['Andrey Altergott', 'vibrant-red-roses-bouquet-with-baby-s-breath-29298897'], ['Генрих Стурки', 'close-up-on-hands-of-wedding-couple-10888027'], ['Lino Lallone', 'dropping-a-ring-in-a-desk-with-flowers-6691052'], ['kaboompics', 'close-up-view-of-a-beautiful-flowers-bouquet-4747643'], ['Yaroslav Shuraev', 'close-up-video-of-string-lights-5614403'], ['Bonus Studio', 'beautiful-table-settings-5032277'], ['Marian Croitoru', 'indulge-in-the-romantic-ambiance-of-an-italian-villa-adorned-with-exquisite-wedding-decor-this-stock-footage-captures-the-charm-and-elegance-of-a-dreamy-celebration-amidst-the-scenic-beau-20203962']];
-$('#credite').append('Imagini gratuite de pe Pexels, de: '); A.forEach(([n, u], i) => $('#credite').append(i ? ', ' : '', leg(n, `https://www.pexels.com/video/${u}/`)));
+const A = [['Orhan Pergel', 'charming-evening-dance-under-string-lights-32009248'], ['Agung Pandit Wiguna', 'romantic-engagement-couple-showing-ring-30190505'], ['Alexander Mass', 'romantic-outdoor-wedding-dance-at-sunset-31252870'], ['Oğuz Uğur', 'a-bride-and-groom-are-standing-in-the-grass-19211601'], ['Airam Dato-on', 'elegant-outdoor-wedding-dance-inspiration-34519848'], ['Jep Gambardella', 'couple-hugging-each-other-5106777'], ['Marian Croitoru', 'indulge-in-the-romantic-ambiance-of-an-italian-villa-adorned-with-exquisite-wedding-decor-this-stock-footage-captures-the-charm-and-elegance-of-a-dreamy-celebration-amidst-the-scenic-beau-20203962']];
+$('#credite').append('Decorul din antet este generat digital. Fotografii gratuite de pe Pexels, de: '); A.forEach(([n, u], i) => $('#credite').append(i ? ', ' : '', leg(n, `https://www.pexels.com/video/${u}/`)));
 }

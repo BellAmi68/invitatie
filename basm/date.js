@@ -9,6 +9,7 @@ window.INVITATIE = {
   data: "2027-07-18T18:00:00+03:00",
 
   titlu: "Vă invităm să celebrați iubirea noastră", // apare cu majuscule
+  salut: "Dragii noștri,",
   mesaj: "Ne-am ales unul pe altul. Apoi i-am ales pe cei cu care vrem să sărbătorim, iar la voi n-am stat pe gânduri.",
   poveste: "Aici vine povestea lor adevărată, în 2-3 propoziții.", // de înlocuit
 
